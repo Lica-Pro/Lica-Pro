@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+  <html lang="en">
+      <head>
+          <title>Lica-Pro site</title>
+          <meta charset="UTF-8">
+          <meta name="viewport",content="width=device-width,
+          initial-scale=1.0">
+          <style>
+              body {
+                  font-family: "Arial";
+                  background-color: white;
+              }
+              #ui {
+                  background-color: black;
+                  display: flex;
+                  padding: 10px;
+              }
+              li.menu a.menua {
+                  color: white;
+                  padding: 10px;
+                  text-decoration: none;
+              }
+              li.menu a.menua:hover {
+                  background-color: grey;
+                  text-decoration: underline;
+              }
+              li.home a.homea {
+                  background-color: grey;
+                  text-decoration: underline;
+              }
+              li.menu {
+                  list-style-type: none;
+              }
+          </style>
+      </head>
+      <body>
+          <ul id="ui">
+              <li class="menu"><a class="menua", href="/">Home</a></li>
+              <li class="menu"><a class="menua", href="/urlreader">URL reader</a></li>
+              <li class="menu home"><a class="menua homea", href="/signintest">Sign in (Test and its unfinished)</a></li>
+              <li class="menu"><a class="menua", href="/commingsoon">Comming soon</a></li>
+          </ul>
+            <h1 style="margin-left: 5px">Welcome back, {{  logging_user['username']  }}</h1>
+            <p style="margin-left:20px;">Your password is {{ logging_user['password'] }}</p>
+            <button type="button", style="margin-left:20px;"><a href="/signintest/", style="text-decoration:none;color:black;">
+            Log out</a></button>
+            <div style="margin:20px;background-color:yellow;">
+                <p style="padding:5px;">Note: Please do not refresh this page because if you, well... if a user signed up after you do, you will see
+                his/her profile since my sign in project isn't finished but to "refresh this page" just click "Sign in (Test and its unfinished
+                )" and then log in.</p>
+            </div>
+      </body>
+  </html>

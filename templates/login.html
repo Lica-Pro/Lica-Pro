@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+  <html lang="en">
+      <head>
+          <title>Lica-Pro site</title>
+          <meta charset="UTF-8">
+          <meta name="viewport",content="width=device-width,
+          initial-scale=1.0">
+          <style>
+              body {
+                  font-family: "Arial";
+                  background-color: white;
+              }
+              #ui {
+                  background-color: black;
+                  display: flex;
+                  padding: 10px;
+              }
+              li.menu a.menua {
+                  color: white;
+                  padding: 10px;
+                  text-decoration: none;
+              }
+              li.menu a.menua:hover {
+                  background-color: grey;
+                  text-decoration: underline;
+              }
+              li.home a.homea {
+                  background-color: grey;
+                  text-decoration: underline;
+              }
+              li.menu {
+                  list-style-type: none;
+              }
+          </style>
+      </head>
+      <body>
+          <ul id="ui">
+              <li class="menu"><a class="menua", href="/">Home</a></li>
+              <li class="menu"><a class="menua", href="/urlreader">URL reader</a></li>
+              <li class="menu home"><a class="menua homea", href="/signintest">Sign in (Test and its unfinished)</a></li>
+              <li class="menu"><a class="menua", href="/commingsoon">Comming soon</a></li>
+          </ul>
+            <h1 style="text-align:center;">Log in (Test and its unfinished)</h1>
+            <form action="/signintest/login/", method="POST", style="text-align:center;">
+                <label>Username: </label><input type="text", name="username" required><br><br>
+                <label>Password: </label><input type="password", name="password" required><br><br>
+                <button type="submit">Log in</button>
+            </form>
+            <p style="color:{{ logcolor }};text-align:center;">{{ errtxtlog }}</p>
+            <p style="text-align:center;">Dont have a account? <a href="/signintest/signup/">Sign up</a></p>
+      </body>
+  </html>
